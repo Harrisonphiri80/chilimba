@@ -1,0 +1,74 @@
+{
+  "header": {"notifications": "Notifications", "noNotifications": "No new notifications", "balance": "Balance", "noGroups": "No groups yet", "requests": "Join requests: {{total}}", "due": "Payment due {{date}}", "overdue": "Payment overdue since {{date}}", "myTurn": "It is your turn to receive the pot"},
+  "nav": { "groups": "Groups", "calculator": "Calculator", "settings": "Settings", "login": "Log in", "logout": "Log out" },
+  "common": { "loading": "Loading…", "retry": "Retry", "back": "Back", "save": "Save", "currencyHint": "in rubles" },
+  "status": { "paid": "Paid", "pending": "Pending", "grace": "Grace period", "late": "Late" },
+  "freq": { "weekly": "Every week", "monthly": "Every month" },
+  "groupStatus": { "forming": "Gathering members", "active": "Active", "finished": "Finished" },
+  "welcome": {
+    "eyebrow": "MUTUAL SAVINGS GROUPS",
+    "title": "Welcome to Chilimba",
+    "lead": "A clear, shared way to run your savings circle. Sign in to see the details.",
+    "locked1": "Your groups and the current cycle",
+    "locked2": "Who pays and who receives the pot",
+    "locked3": "The open ledger with penalties",
+    "signIn": "Sign in to view",
+    "tabLogin": "Log in",
+    "tabRegister": "Register"
+  },
+  "auth": { "name": "Name", "email": "Email", "password": "Password", "login": "Log in", "register": "Create account", "passwordHint": "At least 8 characters" },
+  "groups": {
+    "title": "My groups", "create": "Create a group",
+    "emptyTitle": "You have no groups yet", "emptyText": "Create your own group or join one with an invite code.",
+    "joinTitle": "Join with a code", "joinPlaceholder": "Invite code", "joinButton": "Join",
+    "joinSent": "Request sent. Wait for the admin to approve it.",
+    "pendingApproval": "Waiting for approval", "members": "members", "contribution": "Contribution"
+  },
+  "create": {
+    "title": "New group", "name": "Group name", "contribution": "Contribution, ₽", "frequency": "Frequency", "startDate": "First payment date",
+    "maxMembers": "Maximum members", "graceDays": "Grace days", "penaltyRate": "Penalty per day, % of contribution",
+    "penaltyCap": "Maximum penalty, % of contribution", "feeRate": "Payout fee, %", "submit": "Create group"
+  },
+  "group": {
+    "cycle": "Cycle", "of": "of", "recipient": "Receives the pot", "collected": "Collected", "expected": "To collect",
+    "membersThisCycle": "Members this cycle", "member": "Member", "status": "Status", "penalty": "Penalty", "actions": "Actions",
+    "start": "Start the group", "draw": "Draw the payout order randomly", "inviteCode": "Invite code",
+    "waitingTitle": "The group is gathering members", "waitingText": "When all members are approved, start the group to build the cycle schedule.",
+    "pendingTitle": "Request under review", "pendingText": "The admin has to approve your membership.",
+    "confirmPayout": "Confirm payout", "confirmPaid": "Confirm payment", "pay": "Pay",
+    "ledger": "Ledger", "account": "Group account", "membersLink": "Members", "rotation": "Rotation ring", "payoutDone": "Payout confirmed",
+    "noCycles": "No cycles yet", "allDone": "All cycles are finished"
+  },
+  "members": {
+    "title": "Members and invitations", "pending": "Requests", "approve": "Approve", "reject": "Reject", "list": "Members",
+    "role": "Role", "admin": "Admin", "memberRole": "Member", "position": "Order", "trust": "Trust score",
+    "verification": "Verification", "none": "none", "email": "email", "document": "document",
+    "inviteTitle": "Invite a member", "inviteContact": "Email or phone", "inviteButton": "Create invitation", "inviteCode": "Code for",
+    "noPending": "No new requests"
+  },
+  "ledger": {
+    "title": "Payment ledger", "lead": "Every member can see every entry.", "date": "Date", "member": "Member", "type": "Type",
+    "amount": "Amount", "cycle": "Cycle", "confirmedBy": "Confirmed by", "filter": "Entry type", "all": "All",
+    "emptyTitle": "No entries yet", "emptyText": "Payments will appear here after the first payment."
+  },
+  "type": { "in": "Contribution", "penalty": "Penalty", "payout": "Payout", "fee": "Fee" },
+  "account": {
+    "title": "Group account", "wallet": "Group account", "fund": "Group fund (penalties)", "expected": "Expected this cycle",
+    "missing": "Still missing", "nextPayout": "Next payout", "myPayout": "My payout", "pot": "Pot", "fee": "Service fee",
+    "net": "You receive", "on": "on", "noCycle": "No active cycle", "noMyPayout": "Your payout appears after the group starts"
+  },
+  "payment": {
+    "title": "Cycle contribution", "contribution": "Contribution", "penalty": "Late penalty", "total": "Total", "method": "Payment method",
+    "pay": "Pay", "confirmTest": "Confirm payment (test)", "done": "Payment received", "alreadyPaid": "You have already paid for this cycle.",
+    "cashNote": "Cash: the admin confirms the payment.", "cashSent": "Payment created. Wait for the admin to confirm it.", "toAccount": "To the group account"
+  },
+  "method": { "sbp": "Faster Payments (SBP)", "card": "Bank card", "mobile_money": "Mobile money", "cash": "Cash to the treasurer" },
+  "calc": {
+    "title": "Chilimba calculator", "lead": "Work out the pot, the schedule and the payout. No login needed.", "members": "Members", "contribution": "Contribution, ₽",
+    "frequency": "Frequency", "startDate": "Start date", "feePercent": "Fee, %", "pot": "Pot per cycle", "totalPerMember": "Each member pays in total",
+    "fee": "Service fee", "net": "Recipient gets", "last": "Last payout", "schedule": "Payout schedule", "date": "Date", "number": "#"
+  },
+  "settings": { "title": "Settings", "language": "Interface language", "account": "Account" },
+  "notFound": { "title": "Page not found", "text": "This page does not exist. Check the address or go back to your groups.", "home": "To groups" },
+  "error": { "generic": "Something went wrong", "network": "Cannot reach the server" }
+}
