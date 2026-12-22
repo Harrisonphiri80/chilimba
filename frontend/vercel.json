@@ -1,6 +1,6 @@
 {
   "rewrites": [
-    {"source": "/appi/:path*", "destination": "https://chilimba-ten.vercel.app/api/:path*"},
+    {"source": "/api/:path*", "destination": "https://chilimba-ten.vercel.app/api/:path*"},
     {"source": "/(.*)", "destination": "/index.html"}
   ]
 }
