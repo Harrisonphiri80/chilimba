@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    {"source": "/appi/:path*", "destination": ""},
+    {"source": "/(.*)", "destination": "/index.html"
+  ]
+}
